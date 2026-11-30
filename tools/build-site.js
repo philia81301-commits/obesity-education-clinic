@@ -510,7 +510,7 @@ try{if(localStorage.getItem('glp1-show-doc')==='1')document.documentElement.clas
 </head>
 <body>
 <nav class="top"><div class="wrap">
-  <a class="home" href="./">GLP-1 減重衛教</a>
+  <a class="home" href="./">腸泌素針劑減重</a>
   <span class="sp"></span>
   ${crumb}
   ${sw}
@@ -688,7 +688,7 @@ for (const b of [...BOOKS, ...REFS]) {
   // 目錄插在第一個 h1 之後（標題下方），沒有 h1 就放最前面
   const withToc = wrapDocSections(bodyHtml).replace(/(<\/h1>)/, `$1\n${buildToc(headings)}`);
   const html = page({
-    title: `${b.title}｜GLP-1 減重衛教`,
+    title: `${b.title}｜腸泌素針劑減重`,
     desc: b.desc,
     crumb,
     docSwitch: true,
@@ -726,7 +726,7 @@ const cardHtml = (cls, lv, title, desc, href) =>
   `<a class="card ${cls}" href="${href}"><span class="lv">${lv}</span><h3>${title}</h3><p>${desc}</p></a>`;
 
 const home = page({
-  title: 'GLP-1 減重治療衛教內容體系｜潘湘如醫師',
+  title: '腸泌素針劑減重｜潘湘如醫師',
   desc: 'GLP-1 RA／GIP 週製劑減重治療的分階段飲食運動衛教：起始期、減重期、停滯期、維持期、停藥過渡期，含更年期女性專項與診間衛教單。',
   crumb: '',
   body: `<div class="wrap">
