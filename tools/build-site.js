@@ -639,7 +639,7 @@ if (fs.existsSync(QUIZ_ASSETS)) {
 const VIDEO_ASSETS = path.join(ROOT, 'design', 'assets-video');
 const VIDEO = {
   file: 'scorecard.mp4', poster: 'scorecard-poster.jpg',
-  title: '減重門診成績單', month: '民國115年10月', len: '1 分 43 秒', ver: '2026_10-animated',
+  title: '減重門診成績單', month: '民國115年11月', len: '1 分 43 秒', ver: '2026_11-animated',
   desc: '想試試減重門診嗎？帶你看門診夥伴的真實數據：大家的體重狀況、常合併的健康問題、選擇的治療方式、追蹤期間的減重成效，以及可接受的每月預算。旁白為電腦合成語音，並附字幕，靜音也看得懂。',
 };
 // 健康旅程攻略：候診區循環衛教片（減重／營養／運動／好習慣，固定內容，不需每月更新）
